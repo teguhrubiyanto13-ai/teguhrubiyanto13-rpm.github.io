@@ -1,0 +1,5 @@
+{
+  "name": "Generator RPM",
+  "description": "An application to generate Detailed Learning Plans (Rencana Pembelajaran Mendalam) for all educational levels and subjects using Gemini AI.",
+  "requestFramePermissions": []
+}
